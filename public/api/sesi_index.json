@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "timestamp": "2026-10-01T22:15:35.417634",
-    "exchange_rate": 8.624633,
+    "timestamp": "2026-11-01T21:37:01.598351",
+    "exchange_rate": 8.484005,
     "weights": {
       "1": 0.2,
       "2": 0.2,
@@ -18,40 +18,40 @@
         "category": "방문개호",
         "service_name": "방문개호_신체20분미만",
         "grade": "all",
-        "krw_value": 16419,
-        "last_updated": "2026-10-01 22:15:35"
+        "krw_value": 16151,
+        "last_updated": "2026-11-01 21:37:01"
       },
       {
         "country": "JP",
         "category": "방문개호",
         "service_name": "방문개호_신체30분~60분",
         "grade": "all",
-        "krw_value": 38935,
-        "last_updated": "2026-10-01 22:15:35"
+        "krw_value": 38300,
+        "last_updated": "2026-11-01 21:37:01"
       },
       {
         "country": "JP",
         "category": "노인요양시설",
         "service_name": "개호노인복지시설_1일",
         "grade": "1",
-        "krw_value": 80819,
-        "last_updated": "2026-10-01 22:15:35"
+        "krw_value": 79501,
+        "last_updated": "2026-11-01 21:37:01"
       },
       {
         "country": "JP",
         "category": "노인보건시설",
         "service_name": "개호노인보건시설_1일",
         "grade": "1",
-        "krw_value": 84555,
-        "last_updated": "2026-10-01 22:15:35"
+        "krw_value": 83177,
+        "last_updated": "2026-11-01 21:37:01"
       },
       {
         "country": "JP",
         "category": "특정시설",
         "service_name": "특정시설입소자생활개호_1일",
         "grade": "1",
-        "krw_value": 53388,
-        "last_updated": "2026-10-01 22:15:35"
+        "krw_value": 52517,
+        "last_updated": "2026-11-01 21:37:01"
       }
     ],
     "KR": [
@@ -63,7 +63,7 @@
         "fee": 17500,
         "unit_value": 17500,
         "year": 2026,
-        "last_updated": "2026-10-01",
+        "last_updated": "2026-11-01",
         "source": "data.go.kr (via SESI Engine)"
       },
       {
@@ -74,7 +74,7 @@
         "fee": 26500,
         "unit_value": 26500,
         "year": 2026,
-        "last_updated": "2026-10-01",
+        "last_updated": "2026-11-01",
         "source": "data.go.kr (via SESI Engine)"
       },
       {
@@ -85,7 +85,7 @@
         "fee": 17500,
         "unit_value": 17500,
         "year": 2026,
-        "last_updated": "2026-10-01",
+        "last_updated": "2026-11-01",
         "source": "data.go.kr (via SESI Engine)"
       },
       {
@@ -96,7 +96,7 @@
         "fee": 17500,
         "unit_value": 17500,
         "year": 2026,
-        "last_updated": "2026-10-01",
+        "last_updated": "2026-11-01",
         "source": "data.go.kr (via SESI Engine)"
       },
       {
@@ -107,7 +107,7 @@
         "fee": 96800,
         "unit_value": 96800,
         "year": 2026,
-        "last_updated": "2026-10-01",
+        "last_updated": "2026-11-01",
         "source": "data.go.kr (via SESI Engine)"
       },
       {
@@ -118,7 +118,7 @@
         "fee": 92000,
         "unit_value": 92000,
         "year": 2026,
-        "last_updated": "2026-10-01",
+        "last_updated": "2026-11-01",
         "source": "data.go.kr (via SESI Engine)"
       },
       {
@@ -129,7 +129,7 @@
         "fee": 84000,
         "unit_value": 84000,
         "year": 2026,
-        "last_updated": "2026-10-01",
+        "last_updated": "2026-11-01",
         "source": "data.go.kr (via SESI Engine)"
       },
       {
@@ -140,7 +140,7 @@
         "fee": 84000,
         "unit_value": 84000,
         "year": 2026,
-        "last_updated": "2026-10-01",
+        "last_updated": "2026-11-01",
         "source": "data.go.kr (via SESI Engine)"
       },
       {
@@ -151,7 +151,7 @@
         "fee": 84000,
         "unit_value": 84000,
         "year": 2026,
-        "last_updated": "2026-10-01",
+        "last_updated": "2026-11-01",
         "source": "data.go.kr (via SESI Engine)"
       },
       {
@@ -162,7 +162,7 @@
         "fee": 78000,
         "unit_value": 78000,
         "year": 2026,
-        "last_updated": "2026-10-01",
+        "last_updated": "2026-11-01",
         "source": "data.go.kr (via SESI Engine)"
       },
       {
@@ -173,7 +173,7 @@
         "fee": 54000,
         "unit_value": 54000,
         "year": 2026,
-        "last_updated": "2026-10-01",
+        "last_updated": "2026-11-01",
         "source": "data.go.kr (via SESI Engine)"
       },
       {
@@ -184,15 +184,15 @@
         "fee": 82000,
         "unit_value": 82000,
         "year": 2026,
-        "last_updated": "2026-10-01",
+        "last_updated": "2026-11-01",
         "source": "data.go.kr (via SESI Engine)"
       }
     ]
   },
   "scores": {
-    "jp_weighted_avg_krw": 16419,
+    "jp_weighted_avg_krw": 16151,
     "kr_weighted_avg_krw": 44100,
-    "raw_ratio": 2.6859,
-    "quality_adjusted_sesi_score": 4.4765
+    "raw_ratio": 2.7305,
+    "quality_adjusted_sesi_score": 4.5508
   }
 }
